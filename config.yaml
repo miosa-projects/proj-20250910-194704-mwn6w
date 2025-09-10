@@ -1,0 +1,15 @@
+```yaml
+app:
+  name: "TaskManager"
+  version: "1.0.0"
+  environment: "development"
+  port: 8080
+  secret_key: "change-me-in-production"
+
+database:
+  url: "sqlite:///tasks.db"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(message)s"
+```
